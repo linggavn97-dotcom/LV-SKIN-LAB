@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LV SKIN LAB- Jasa Maklon Skincare & Kosmetik BPOM Terpercaya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2a1a3d;
+            --secondary: #ff6b9d;
+            --accent: #ffd93d;
+            --light: #fef9f3;
+            --dark: #1a0f2e;
+            --text: #4a4a4a;
+            --gradient-pink: linear-gradient(135deg, #ff6b9d 0%, #ff8fab 100%);
+            --gradient-purple: linear-gradient(135deg, #6e3cff 0%, #9d6fff 100%);
+            --gradient-hero: linear-gradient(135deg, rgba(110, 60, 255, 0.05) 0%, rgba(255, 107, 157, 0.05) 100%);
+            --shadow: 0 20px 60px rgba(42, 26, 61, 0.12);
+            --shadow-hover: 0 30px 80px rgba(255, 107, 157, 0.25);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Sora', sans-serif;
+            background: var(--light);
+            color: var(--text);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 5%;
+            font-size: 0.85rem;
+        }
+
+        .top-bar-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-bar-contact {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .top-bar-social {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .top-bar-social a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .top-bar-social a:hover {
+            color: var(--accent);
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            background: rgba(254, 249, 243, 0.98);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            padding: 1.2rem 5%;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--gradient-pink);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-pink);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: var(--gradient-pink);
+            color: white;
+            padding: 0.9rem 2.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(255, 107, 157, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 4rem 5%;
+            position: relative;
+            overflow: hidden;
+            background: var(--gradient-hero);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -15%;
+            width: 60%;
+            height: 120%;
+            background: radial-gradient(circle, rgba(255, 107, 157, 0.15) 0%, transparent 70%);
+            animation: float 15s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(-30px, 30px) scale(1.1); }
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            animation: fadeInLeft 1s ease-out;
+        }
+
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: white;
+            color: var(--secondary);
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            animation: fadeIn 1s ease-out 0.2s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            animation: fadeIn 1s ease-out 0.4s both;
+        }
+
+        .hero-title .highlight {
+            background: var(--gradient-pink);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: 1.15rem;
+            color: var(--text);
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+            animation: fadeIn 1s ease-out 0.6s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            animation: fadeIn 1s ease-out 0.8s both;
+        }
+
+        .primary-btn {
+            background: var(--gradient-pink);
+            color: white;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.3);
+            display: inline-block;
+        }
+
+        .primary-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .secondary-btn {
+            background: white;
+            color: var(--primary);
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary);
+        }
+
+        .secondary-btn:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .hero-badges {
+            display: flex;
+            gap: 2rem;
+            margin-top: 3rem;
+            animation: fadeIn 1s ease-out 1s both;
+        }
+
+        .badge-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: white;
+            padding: 1rem 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .badge-icon {
+            font-size: 1.5rem;
+        }
+
+        .badge-text {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .hero-image {
+            position: relative;
+            animation: fadeInRight 1s ease-out;
+        }
+
+        @keyframes fadeInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .hero-image-img {
+        width: 100%;
+        height: 550px;
+        object-fit: cover;
+        border-radius: 30px;
+        box-shadow: var(--shadow);
+        }
+
+
+        /* Stats Section */
+        .stats {
+            padding: 4rem 5%;
+            background: var(--primary);
+            color: white;
+        }
+
+        .stats-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 3rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-family: 'DM Serif Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            background: var(--gradient-pink);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* About Section */
+        .about {
+            padding: 8rem 5%;
+            background: white;
+        }
+
+        .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+        }
+
+        .section-label {
+            color: var(--secondary);
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .section-description {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            margin-bottom: 2.5rem;
+        }
+
+        .features-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-pink);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .feature-content h4 {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .feature-content p {
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image-img {
+         width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-radius: 30px;
+        box-shadow: var(--shadow);
+        }
+
+        /* Process Section */
+        .process {
+            padding: 8rem 5%;
+            background: var(--gradient-hero);
+        }
+
+        .process-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .process-card {
+            background: white;
+            padding: 3rem 2.5rem;
+            border-radius: 25px;
+            text-align: center;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .process-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .process-number {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-pink);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 20px rgba(255, 107, 157, 0.4);
+        }
+
+        .process-icon {
+            font-size: 3rem;
+            margin: 2rem 0 1.5rem;
+        }
+
+        .process-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .process-description {
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 8rem 5%;
+            background: white;
+        }
+
+        .products-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: var(--light);
+            border-radius: 20px;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+        }
+
+        .product-card:hover {
+            border-color: var(--secondary);
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .product-icon img {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+        }
+
+        .product-icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .product-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-description {
+            font-size: 0.85rem;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Trust Section */
+        .trust {
+            padding: 8rem 5%;
+            background: var(--primary);
+            color: white;
+        }
+
+        .trust-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .trust-header .section-title {
+            color: white;
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .trust-card {
+            text-align: center;
+            padding: 3rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .trust-percentage {
+            font-family: 'DM Serif Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            background: var(--gradient-pink);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .trust-label {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Brands Section */
+        .brands {
+            padding: 6rem 5%;
+            background: var(--light);
+        }
+
+        .brands-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .brands-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 3rem;
+            font-weight: 600;
+        }
+
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .brand-logo {
+            height: 80px;
+            background: white;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: var(--primary);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .brand-logo:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* CTA Section */
+        .final-cta {
+            padding: 8rem 5%;
+            background: var(--gradient-pink);
+            color: white;
+            text-align: center;
+        }
+
+        .final-cta .section-title {
+            color: white;
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .final-cta-description {
+            font-size: 1.3rem;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+        }
+
+        .final-cta-button {
+            background: white;
+            color: var(--secondary);
+            padding: 1.5rem 4rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+            display: inline-block;
+        }
+
+        .final-cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 80px rgba(0,0,0,0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 5rem 5% 2rem;
+        }
+
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--gradient-pink);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-description {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .footer-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .footer-contact-item {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-contact-item:hover {
+            color: var(--accent);
+        }
+
+        .footer-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Mobile Menu */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary);
+            transition: all 0.3s ease;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-container, .about-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .stats-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .trust-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .brands-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .hero {
+                padding: 3rem 5%;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .stats-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .brands-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+        }
+
+        /* Scroll Animation */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        .scroll-animate.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-contact">
+                <span>📞 083132437452</span>
+                <span>✉️ marketing@lvskinlab.com</span>
+            </div>
+            <div class="top-bar-social">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">TikTok</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">LV SKIN LAB</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#proses">Proses</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <a href="#kontak" class="cta-button">Hubungi Kami</a>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">🏆 BPOM & HALAL Licensed</div>
+                <h1 class="hero-title">
+                    Inovasi & Kualitas Terbaik untuk Produk <span class="highlight">Skincare</span> Impian Anda
+                </h1>
+                <p class="hero-description">
+                    Wujudkan produk skincare berkualitas untuk brand Anda melalui proses yang cepat dan efisien bersama LV SKIN LAB. Partner terpercaya dengan sertifikasi BPOM & HALAL.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#kontak" class="primary-btn">Mulai Konsultasi</a>
+                    <a href="#produk" class="secondary-btn">Lihat Produk</a>
+                </div>
+                <div class="hero-badges">
+                    <div class="badge-item">
+                        <div class="badge-icon">✓</div>
+                        <div class="badge-text">BPOM Certified</div>
+                    </div>
+                    <div class="badge-item">
+                        <div class="badge-icon">✓</div>
+                        <div class="badge-text">Halal Certified</div>
+                    </div>
+                    <div class="badge-item">
+                        <div class="badge-icon">✓</div>
+                        <div class="badge-text">ISO Certified</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/images hero-product.jpg.png" alt="Produk Skincare" class="hero-image-img">
+            </div>
+        </div>
+     </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">321+</div>
+                <div class="stat-label">Brand Partner</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Varian Produk</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Tim Profesional</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Kepuasan Klien</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about scroll-animate" id="tentang">
+        <div class="section-container">
+            <div class="about-grid">
+                <div>
+                    <div class="section-label">Tentang Kami</div>
+                    <h2 class="section-title">One Stop Cosmetic & Skincare Toll-Manufacturer</h2>
+                    <p class="section-description">
+                        LV SKIN LAB adalah penyedia jasa maklon kosmetik terbaik dan terdepan, memberikan jaminan kualitas dan kepercayaan dengan sertifikasi legal BPOM & HALAL Indonesia.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-content">
+                                <h4>Proses Cepat & Akurat</h4>
+                                <p>Timeline produksi yang efisien tanpa mengorbankan kualitas</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🔬</div>
+                            <div class="feature-content">
+                                <h4>Formulasi Produk Inovatif</h4>
+                                <p>Tim R&D berpengalaman dengan teknologi terkini</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🏭</div>
+                            <div class="feature-content">
+                                <h4>Bahan Baku & Teknologi Terkini</h4>
+                                <p>Menggunakan ingredient premium dari supplier terpercaya</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">👥</div>
+                            <div class="feature-content">
+                                <h4>Dihandle Oleh Tim Profesional</h4>
+                                <p>Expert team yang dedicated untuk kesuksesan brand Anda</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/images about.jpg.png" alt="Tentang LV SKIN LAB" class="about-image-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process scroll-animate" id="proses">
+        <div class="section-container">
+            <div class="process-header">
+                <div class="section-label">Proses Maklon</div>
+                <h2 class="section-title">Proses Maklon yang Mudah dan Cepat</h2>
+                <p class="section-description">Layanan all-in-one yang dikelola oleh tim profesional kami</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-number">1</div>
+                    <div class="process-icon">👭🏻</div>
+                    <h3 class="process-title">Konsultasi</h3>
+                    <p class="process-description">
+                        Tim marketing kami siap membantu dan memberikan arahan dalam pengembangan produk Anda
+                    </p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">2</div>
+                    <div class="process-icon">🧪</div>
+                    <h3 class="process-title">Sampling Produk</h3>
+                    <p class="process-description">
+                        Tim R&D meracik sampel produk sesuai formulasi dan spesifikasi yang Anda inginkan
+                    </p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">3</div>
+                    <div class="process-icon">🎨</div>
+                    <h3 class="process-title">Desain & Kemasan</h3>
+                    <p class="process-description">
+                        Rekomendasi desain produk dan packaging yang menarik untuk brand Anda
+                    </p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">4</div>
+                    <div class="process-icon">📋</div>
+                    <h3 class="process-title">Registrasi BPOM</h3>
+                    <p class="process-description">
+                        Kami bantu proses registrasi BPOM untuk memastikan produk legal dan siap dipasarkan
+                    </p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">5</div>
+                    <div class="process-icon">🏭</div>
+                    <h3 class="process-title">Proses Produksi</h3>
+                    <p class="process-description">
+                        Produksi massal dengan standar tinggi oleh tim profesional kami
+                    </p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">6</div>
+                    <div class="process-icon">🚚</div>
+                    <h3 class="process-title">Pengiriman</h3>
+                    <p class="process-description">
+                        Produk dikirim langsung ke alamat Anda dengan jaminan keamanan dan kecepatan
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products scroll-animate" id="produk">
+        <div class="section-container">
+            <div class="products-header">
+                <div class="section-label">Produk Kami</div>
+                <h2 class="section-title">Kami Mampu Memproduksi Beragam Jenis Produk Kecantikan</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+            <div class="product-icon">
+              <img src="images/skincare.png.jpg" alt="Skincare">
+             </div>
+             <h3 class="product-name">Skincare</h3>
+             <p class="product-description">
+               Moisturizer, serum, facial wash, sunscreen, day cream
+             </p>
+            </div>
+
+                <div class="product-card">
+             <div class="product-icon">
+                 <img src="images/bodycare.png.jpg" alt="Bodycare">
+            </div>
+            <h3 class="product-name">Bodycare</h3>
+            <p class="product-description">
+                Body lotion, body scrub, body serum, hand wash
+             </p>
+            </div>
+
+                <div class="product-card">
+            <div class="product-icon">
+            <img src="images/haircare.jpg" alt="Haircare">
+            </div>
+            <h3 class="product-name">Haircare</h3>
+            <p class="product-description">
+                Shampoo, hair tonic, hair spray, hair serum, conditioner
+            </p>
+            </div>
+
+                <div class="product-card">
+            <div class="product-icon">
+            <img src="images/decorative.jpg" alt="Decorative">
+            </div>
+            <h3 class="product-name">Decorative</h3>
+             <p class="product-description">
+                Lip tint, blush on, mascara, BB cream, Foundation
+            </p>
+            </div>
+
+                <div class="product-card">
+            <div class="product-icon">
+         <img src="images/parfum.png" alt="Parfume">
+            </div>
+        <h3 class="product-name">Parfume</h3>
+        <p class="product-description">
+             Eau De Parfum, Eau De Toilette, Extrait De Parfum
+        </p>
+        </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust scroll-animate">
+        <div class="section-container">
+            <div class="trust-header">
+                <div class="section-label" style="color: var(--accent);">Tingkat Kepuasan</div>
+                <h2 class="section-title">Tingkat Kepuasan Klien Kami Mencapai Lebih Dari 95%</h2>
+            </div>
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="trust-percentage">95%</div>
+                    <div class="trust-label">Kualitas Produk</div>
+                </div>
+                <div class="trust-card">
+                    <div class="trust-percentage">98%</div>
+                    <div class="trust-label">Kecepatan</div>
+                </div>
+                <div class="trust-card">
+                    <div class="trust-percentage">100%</div>
+                    <div class="trust-label">Legalitas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Final CTA -->
+    <section class="final-cta scroll-animate" id="kontak">
+        <div class="section-container">
+            <h2 class="section-title">Apakah Anda Pemilik Brand dan ingin Produk Anda Menjadi Tren di Pasaran?</h2>
+            <p class="final-cta-description">
+                Diskusikan kebutuhan produksi brand Anda bersama tim kami hari ini dan wujudkan produk skincare impian Anda!
+            </p>
+            <a href="#" class="final-cta-button">Hubungi Kami Sekarang</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div>
+                <div class="footer-logo">LV SKIN LAB</div>
+                <p class="footer-description">
+                    LV SKIN LAB menawarkan layanan jasa maklon kosmetik dan skincare berstandar tinggi, menjamin keamanan dan kualitas produk dengan sertifikasi resmi dari BPOM & HALAL Indonesia.
+                </p>
+                <div class="footer-contact">
+                    <a href="#" class="footer-contact-item">📍 Jr. Kubu Gadang taeh Baruah</a>
+                    <a href="#" class="footer-contact-item">📞 083132437452</a>
+                    <a href="#" class="footer-contact-item">✉️ marketing@lvskinlab.com</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-title">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#tentang">Tentang Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Layanan Maklon</a></li>
+                    <li><a href="#proses">Tata Cara</a></li>
+                    <li><a href="#produk">Produk</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#kontak">Hubungi Kami</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LV SKIN LAB. All rights reserved. | Jasa Maklon Skincare & Kosmetik BPOM Terpercaya</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-animate').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Mobile Menu Toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            });
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
